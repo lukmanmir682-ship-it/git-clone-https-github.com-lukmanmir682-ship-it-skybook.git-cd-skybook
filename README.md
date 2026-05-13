@@ -1,1 +1,5 @@
-# git-clone-https-github.com-lukmanmir682-ship-it-skybook.git-cd-skybook
+echo "# SkyBook - Airline Ticket Booking Platform" > README.md
+git add README.md
+git commit -m "Initial commit"
+git branch -M main
+git push -u origin main
